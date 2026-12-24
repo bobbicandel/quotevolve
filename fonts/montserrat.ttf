@@ -85,13 +85,13 @@
   <meta name="route-pattern" content="/:user_id/:repository/raw/*name(/*path)" data-turbo-transient>
   <meta name="route-controller" content="blob" data-turbo-transient>
   <meta name="route-action" content="raw" data-turbo-transient>
-  <meta name="fetch-nonce" content="v2:d2828b19-3283-8efc-e42f-b4d6ca48e128">
+  <meta name="fetch-nonce" content="v2:e136b1b7-ac60-bb18-2e71-6edd4f2df386">
 
     
   <meta name="current-catalog-service-hash" content="f3abb0cc802f3d7b95fc8762b94bdcb13bf39634c40c357301c4aa1d67a256fb">
 
 
-  <meta name="request-id" content="5567:3881B3:940207:1335F40:6B2C4EBF" data-turbo-transient="true" /><meta name="html-safe-nonce" content="037368501f60e970e567024161ed3aa2279394e8fd3e5b41df98e849f93c5c48" data-turbo-transient="true" /><meta name="visitor-payload" content="eyJyZWZlcnJlciI6bnVsbCwicmVxdWVzdF9pZCI6IjU1Njc6Mzg4MUIzOjk0MDIwNzoxMzM1RjQwOjZCMkM0RUJGIiwidmlzaXRvcl9pZCI6IjI4NzMxMzE3OTA5Mzc4MjIwNyIsInJlZ2lvbl9lZGdlIjoid2VzdHVzMiIsInJlZ2lvbl9yZW5kZXIiOiJlYXN0dXMzIn0=" data-turbo-transient="true" /><meta name="visitor-hmac" content="62df583fa41727b9ef395fcda8c0a528527ba1fd5c17dd9f88b785653b816bcc" data-turbo-transient="true" />
+  <meta name="request-id" content="8019:27A070:F21094:11CD73D:6B2CAE03" data-turbo-transient="true" /><meta name="html-safe-nonce" content="6fb33f2ff00966cb7d0b66dfc33908080cd7a3a96a5e2ab47c24371adb87b4e7" data-turbo-transient="true" /><meta name="visitor-payload" content="eyJyZWZlcnJlciI6bnVsbCwicmVxdWVzdF9pZCI6IjgwMTk6MjdBMDcwOkYyMTA5NDoxMUNENzNEOjZCMkNBRTAzIiwidmlzaXRvcl9pZCI6IjU3MzUyNzY0MzI5NTg3Mjk3MzEiLCJyZWdpb25fZWRnZSI6ImlhZCIsInJlZ2lvbl9yZW5kZXIiOiJlYXN0dXMzIn0=" data-turbo-transient="true" /><meta name="visitor-hmac" content="921efe85b11e7224bebf2b9f82ad40c79ade2a9d8a1cc06b3ca99319c19f7bb5" data-turbo-transient="true" />
 
 
     <meta name="hovercard-subject-tag" content="repository:30675533" data-turbo-transient>
@@ -198,7 +198,7 @@
 
   <meta name="browser-errors-url" content="https://api.github.com/_private/browser/errors">
 
-  <meta name="release" content="de491e39a5b3ccf6c98f217b8b21b51824c55e22" data-turbo-track="reload">
+  <meta name="release" content="b80201a29c8ba5e9a473b82c064da8be86dd0aef" data-turbo-track="reload">
   <meta name="ui-target" content="full">
 
   <link rel="mask-icon" href="https://github.githubassets.com/assets/pinned-octocat-093da3e6fa40.svg" color="#000000">
@@ -289,10 +289,10 @@
           <span class="js-stale-session-flash-signed-out" hidden>You signed out in another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
           <span class="js-stale-session-flash-switched" hidden>You switched accounts on another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
 
-    <button id="icon-button-eae103c6-710f-4db3-a960-7f1d836a9661" aria-labelledby="tooltip-5fae0d11-df14-49a0-b663-9a512f703538" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
+    <button id="icon-button-70839d65-b7b9-4333-b58d-530b6a6c0907" aria-labelledby="tooltip-465bd1f8-c1d6-4c89-94cf-4a1691612b88" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</button><tool-tip id="tooltip-5fae0d11-df14-49a0-b663-9a512f703538" for="icon-button-eae103c6-710f-4db3-a960-7f1d836a9661" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
+</button><tool-tip id="tooltip-465bd1f8-c1d6-4c89-94cf-4a1691612b88" for="icon-button-70839d65-b7b9-4333-b58d-530b6a6c0907" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
 
 
   
