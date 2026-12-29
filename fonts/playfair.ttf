@@ -85,13 +85,13 @@
   <meta name="route-pattern" content="/:user_id/:repository/raw/*name(/*path)" data-turbo-transient>
   <meta name="route-controller" content="blob" data-turbo-transient>
   <meta name="route-action" content="raw" data-turbo-transient>
-  <meta name="fetch-nonce" content="v2:a750c814-01a0-cec2-b77d-cffebd09f0a4">
+  <meta name="fetch-nonce" content="v2:02e7d0f8-94a8-3dc7-b5e8-7e5c45425172">
 
     
   <meta name="current-catalog-service-hash" content="f3abb0cc802f3d7b95fc8762b94bdcb13bf39634c40c357301c4aa1d67a256fb">
 
 
-  <meta name="request-id" content="903A:3354C0:76BF1:8F6F4:6B330F13" data-turbo-transient="true" /><meta name="html-safe-nonce" content="97bdf8374125619f7758b337034cf76a488f79fb26bc5b4f4330ec7332121236" data-turbo-transient="true" /><meta name="visitor-payload" content="eyJyZWZlcnJlciI6bnVsbCwicmVxdWVzdF9pZCI6IjkwM0E6MzM1NEMwOjc2QkYxOjhGNkY0OjZCMzMwRjEzIiwidmlzaXRvcl9pZCI6Ijg3ODUwODQyMTEwNzgwNDEzNjMiLCJyZWdpb25fZWRnZSI6ImlhZCIsInJlZ2lvbl9yZW5kZXIiOiJlYXN0dXMzIn0=" data-turbo-transient="true" /><meta name="visitor-hmac" content="00a7c380bf8c3a6ffc8aa0343eaa1c19fc0a3f7bf12077a3b2d7b74e2d19201b" data-turbo-transient="true" />
+  <meta name="request-id" content="5C52:2A6D02:182584:1CC36F:6B33C7CD" data-turbo-transient="true" /><meta name="html-safe-nonce" content="843a37886ae69668c06a8928450d947c864c4dba2781f47dd3b96be6d71b83b6" data-turbo-transient="true" /><meta name="visitor-payload" content="eyJyZWZlcnJlciI6bnVsbCwicmVxdWVzdF9pZCI6IjVDNTI6MkE2RDAyOjE4MjU4NDoxQ0MzNkY6NkIzM0M3Q0QiLCJ2aXNpdG9yX2lkIjoiMTI1Nzg2OTg5NTU3MTU4OTA2OSIsInJlZ2lvbl9lZGdlIjoiaWFkIiwicmVnaW9uX3JlbmRlciI6ImVhc3R1czMifQ==" data-turbo-transient="true" /><meta name="visitor-hmac" content="2e913ff738d3245cc8d16bccbfad1f6a16b25d493f3e612d300e2396c28921ea" data-turbo-transient="true" />
 
 
     <meta name="hovercard-subject-tag" content="repository:30675533" data-turbo-transient>
@@ -198,8 +198,8 @@
 
   <meta name="browser-errors-url" content="https://api.github.com/_private/browser/errors">
 
-  <meta name="release" content="c4d84213dd6de0068eff32484a732e232ad36faa" data-turbo-track="reload">
-  <meta name="ui-target" content="canary-2">
+  <meta name="release" content="bf099583f5b94740d17a364115c48b02ebd2bcb2" data-turbo-track="reload">
+  <meta name="ui-target" content="full">
 
   <link rel="mask-icon" href="https://github.githubassets.com/assets/pinned-octocat-093da3e6fa40.svg" color="#000000">
   <link rel="alternate icon" class="js-site-favicon" type="image/png" href="https://github.githubassets.com/favicons/favicon.png">
@@ -289,10 +289,10 @@
           <span class="js-stale-session-flash-signed-out" hidden>You signed out in another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
           <span class="js-stale-session-flash-switched" hidden>You switched accounts on another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
 
-    <button id="icon-button-70122efa-33fe-419d-81f7-4183f76dd4cb" aria-labelledby="tooltip-f942f55e-3a45-40ea-984c-1243856e7f91" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
+    <button id="icon-button-22a62e80-23bd-4d6b-95c9-eef3e2406a97" aria-labelledby="tooltip-342c2b22-ac16-42fc-9024-286139935cc7" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</button><tool-tip id="tooltip-f942f55e-3a45-40ea-984c-1243856e7f91" for="icon-button-70122efa-33fe-419d-81f7-4183f76dd4cb" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
+</button><tool-tip id="tooltip-342c2b22-ac16-42fc-9024-286139935cc7" for="icon-button-22a62e80-23bd-4d6b-95c9-eef3e2406a97" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
 
 
   
@@ -419,7 +419,7 @@
     <ghcc-consent id="ghcc" class="position-fixed bottom-0 left-0" style="z-index: 999999"
       data-locale="en"
       data-initial-cookie-consent-allowed=""
-      data-cookie-consent-required="true"
+      data-cookie-consent-required="false"
     ></ghcc-consent>
 
 
