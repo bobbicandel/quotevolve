@@ -1,5 +1,7 @@
 # Islamic Quote Posters
 
+![](poster/1072.png)
+
 ![](poster/1071.png)
 
 ![](poster/1070.png)
